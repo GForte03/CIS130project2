@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    font-family: Roboto, Arial, sans-serif; /* body font */
+    background: #f8f5ff; 
+    color: #1e1a2b;
+    line-height: 1.6;
+}
+
+h1, h2 {
+    font-family: 'Merriweather', serif; /* heading font */
+}
+
+/* link styling */
+a {
+    color: #6a0dad; 
+}
+a:focus, button:focus, input:focus {
+    outline: 3px solid #9b4dff; /* bright accessible violet */
+    outline-offset: 2px;
+}
+
+/* HEADER*/
+.header {
+    background: #4b0082; 
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+/* GRID LAYOUT */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+.card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(75, 0, 130, 0.15); /* subtle violet shadow */
+}
+
+/* IMAGES */
+.candidate-photo {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* BUTTONS*/
+.btn {
+    padding: 0.75rem 1.25rem;
+    border: none;
+    background: #6a0dad; /* main violet */
+    color: white;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #4b0082; /* darker violet for hover */
+}
+
+/* FORMS */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+input {
+    padding: 0.5rem;
+    border: 1px solid #6a0dad;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+/* FOOTER */
+.footer {
+    background: #4b0082;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+.footer a {
+    color: #c8a4ff; 
+}
